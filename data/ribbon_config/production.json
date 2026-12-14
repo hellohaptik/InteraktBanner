@@ -1,6 +1,33 @@
 [
   {
     "closeLimit": 1,
+    "id": "ribbon-14th-dec-2026",
+    "text": "Meta/Whatsapp APIs is facing outage, we are working with them to get it resolved.",
+    "theme": {
+      "bg": "#BE364E",
+      "color": "#ffffff"
+    },
+    "position": "top",
+    "priority": 1,
+    "icon": {
+      "name": "bell",
+      "size": "small",
+      "color": "#ffffff"
+    },
+    "pages": [
+      "/inbox",
+      "/templates/list",
+      "^/notification$"
+    ],
+    "expireOn": {
+      "year": 2026,
+      "month": 12,
+      "date": 15,
+      "hour": 10
+    }
+  },
+  {
+    "closeLimit": 1,
     "id": "ribbon-9-Oct",
     "text": "[Workshop] Get your Shopify store Diwali-ready | 22nd Oct @ 11 AM",
     "cta": {
